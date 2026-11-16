@@ -1,0 +1,28 @@
+{
+    "project": "Phishing Site Prediction",
+    "model": "KNeighborsClassifier",
+    "trained_date": "2026-07",
+    "test_parameters": {
+        "cv": 10,
+        "n_neighbors": 13,
+        "weights": "distance",
+        "metric": "manhattan",
+        "p": 1
+    },
+    "final_parameters": {
+        "cv": 10,
+        "n_neighbors": 13,
+        "weights": "distance",
+        "metric": "manhattan",
+        "p": 1
+    },
+    "metrics": {
+        "Accuracy Score": 0.9687924016282226,
+        "Precision Score": 0.9625796178343949,
+        "Recall": 0.9821283509341998,
+        "ROC AUC Score Train": 0.9997223066778832,
+        "ROC AUC Score Test": 0.9928360052388137,
+        "ROC AUC Score Full": 0.9997234140043041,
+        "Class Balance": "1: 55.7%, -1: 44.3%"
+    }
+}

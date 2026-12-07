@@ -1,0 +1,28 @@
+{
+    "project": "Banknote Authenticity Prediction",
+    "model": "KNeighborsClassifier",
+    "trained_date": "2026-09",
+    "test_parameters": {
+        "cv": 5,
+        "n_neighbors": 23,
+        "weights": "distance",
+        "metric": "euclidean",
+        "p": 1
+    },
+    "final_parameters": {
+        "cv": 5,
+        "n_neighbors": 35,
+        "weights": "distance",
+        "metric": "euclidean",
+        "p": 1
+    },
+    "metrics": {
+        "Accuracy Score": 1.0,
+        "Precision Score": 1.0,
+        "Recall": 1.0,
+        "ROC AUC Score Train": 1.0,
+        "ROC AUC Score Test": 1.0,
+        "ROC AUC Score Full": 1.0,
+        "Class Balance": "0: 55.5%, 1: 44.5%"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "project": "Meteorite Mass Prediction",
+    "model": "KNeighborsRegressor",
+    "trained_date": "2026-07",
+    "test_parameters": {
+        "cv": 3,
+        "n_neighbors": 29,
+        "weights": "distance",
+        "metric": "manhattan",
+        "p": 2
+    },
+    "final_parameters": {
+        "cv": 3,
+        "n_neighbors": 29,
+        "weights": "distance",
+        "metric": "manhattan",
+        "p": 2
+    },
+    "metrics": {
+        "RMSE": 1732.604524567033,
+        "MAE": 453.99017391529406,
+        "R2_train": 0.7471173374839106,
+        "R2_test": 0.13518857696085784,
+        "R2_full": 0.7956098018793021,
+        "Mean_Meteorite_Mass_in_Gramms": 499.8764722271914
+    }
+}

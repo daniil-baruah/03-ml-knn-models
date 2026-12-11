@@ -1,0 +1,27 @@
+{
+    "project": "Energy Efficiency Prediction",
+    "model": "KNeighborsRegressor",
+    "trained_date": "2026-07",
+    "test_parameters": {
+        "cv": 5,
+        "n_neighbors": 5,
+        "weights": "distance",
+        "metric": "manhattan",
+        "p": 1
+    },
+    "final_parameters": {
+        "cv": 5,
+        "n_neighbors": 3,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "p": 1
+    },
+    "metrics": {
+        "RMSE": 1.2839906053206005,
+        "MAE": 0.8881038564866304,
+        "R2_train": 1.0,
+        "R2_test": 0.9817772705484258,
+        "R2_full": 0.9910481227974222,
+        "Mean_Energy_Efficiency": 23.44748046875
+    }
+}

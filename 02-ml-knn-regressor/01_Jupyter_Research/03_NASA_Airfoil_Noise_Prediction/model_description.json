@@ -1,0 +1,27 @@
+{
+    "project": "NASA Airfoil Noise Prediction",
+    "model": "KNeighborsRegressor",
+    "trained_date": "2026-07",
+    "test_parameters": {
+        "cv": 7,
+        "n_neighbors": 3,
+        "weights": "distance",
+        "metric": "manhattan",
+        "p": 1
+    },
+    "final_parameters": {
+        "cv": 7,
+        "n_neighbors": 9,
+        "weights": "distance",
+        "metric": "manhattan",
+        "p": 1
+    },
+    "metrics": {
+        "RMSE": 2.376258449041436,
+        "MAE": 1.6404009009916511,
+        "R2_train": 0.9985081581833974,
+        "R2_test": 0.8783655563198881,
+        "R2_full": 1.0,
+        "Airfoil_Noise_Mean": 124.83594278110448
+    }
+}

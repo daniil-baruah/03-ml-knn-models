@@ -1,0 +1,28 @@
+{
+    "project": "Steel Plate Fault Prediction",
+    "model": "KNeighborsRegressor",
+    "trained_date": "2026-07",
+    "test_parameters": {
+        "cv": 7,
+        "n_neighbors": 3,
+        "weights": "distance",
+        "metric": "manhattan",
+        "p": 1
+    },
+    "final_parameters": {
+        "cv": 7,
+        "n_neighbors": 5,
+        "weights": "distance",
+        "metric": "manhattan",
+        "p": 1
+    },
+    "metrics": {
+        "RMSE": 2.8031014742297424,
+        "MAE": 1.3454474799681706,
+        "R2_train": 0.9727107412381386,
+        "R2_test": 0.9741552417863724,
+        "R2_full": 1.0,
+        "Log_Steel_Plate_Fault_Mean": 2.4923883565172593,
+        "Steel_Plate_Fault_Mean": 11.090117175524671
+    }
+}
